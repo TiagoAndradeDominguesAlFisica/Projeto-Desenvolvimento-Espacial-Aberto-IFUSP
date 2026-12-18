@@ -1,0 +1,78 @@
+# Projeto de Desenvolvimento Espacial Aberto
+
+**Pesquisa aberta em materiais, instrumentação e sustentabilidade para aplicações na alta atmosfera e no espaço.**
+
+> **Status:** Fase 0 — organização, revisão bibliográfica e definição do primeiro estudo experimental.  
+> **Natureza:** iniciativa independente em estruturação; não representa oficialmente o IFUSP, a USP ou qualquer outra instituição.
+
+## Visão
+
+Investigar e desenvolver, de forma colaborativa e documentada, materiais, métodos experimentais e tecnologias acessíveis que contribuam para aplicações espaciais mais sustentáveis.
+
+O projeto busca aproximar Física dos Materiais, Física Experimental, Engenharia, Química, Computação, design e divulgação científica. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
+
+## Problema de pesquisa
+
+Como materiais e soluções de baixo custo podem ser caracterizados e avaliados para uso em plataformas experimentais destinadas à alta atmosfera, considerando desempenho, reparabilidade, recuperação, ciclo de vida e geração de resíduos?
+
+## Primeiro recorte: caracterização de materiais
+
+A primeira etapa será um estudo comparativo, em ambiente de laboratório e sob orientação adequada, de materiais candidatos para componentes não críticos de uma plataforma experimental recuperável.
+
+O estudo poderá considerar:
+- massa e densidade;
+- propriedades mecânicas disponíveis na literatura e em ensaios autorizados;
+- resposta a ciclos de temperatura;
+- exposição ambiental simulada, quando houver infraestrutura apropriada;
+- reparabilidade, reutilização e fim de vida;
+- custo, disponibilidade e impactos conhecidos do material.
+
+Nenhum material será considerado adequado para voo apenas com base em sua origem natural, reciclada ou biodegradável. As propriedades e limitações precisam ser medidas e documentadas.
+
+## Linhas de pesquisa
+
+1. **Materiais e sustentabilidade:** polímeros, compósitos, materiais reciclados e alternativas de menor impacto.
+2. **Plataformas experimentais:** arquitetura modular, recuperação e reutilização de cargas de pesquisa.
+3. **Instrumentação:** sensores, aquisição de dados e telemetria.
+4. **Ambiente de alta altitude:** estudo de temperatura, pressão, radiação UV e outras condições ambientais.
+5. **Tecnologias espaciais:** revisão teórica de propulsão, métodos alternativos de acesso ao espaço e mitigação de detritos.
+6. **Modelagem e dados:** simulações, análise e publicação de conjuntos de dados.
+
+## Princípios
+
+- **Método científico:** hipóteses, métodos, incertezas, dados e limitações explícitos.
+- **Abertura:** documentação pública e histórico de alterações.
+- **Segurança:** atividades experimentais somente com avaliação de risco, infraestrutura apropriada, supervisão e autorizações aplicáveis.
+- **Sustentabilidade verificável:** avaliar o ciclo de vida e evitar alegações ambientais sem evidência.
+- **Colaboração:** acolher contribuições de diferentes formações e níveis de experiência.
+- **Reprodutibilidade:** registrar condições de ensaio, instrumentos, calibração e versões dos arquivos.
+
+## Etapas de desenvolvimento
+
+- [ ] **Fase 0 — Organização:** escopo, referências, governança e identificação de possíveis orientadores/parceiros.
+- [ ] **Fase 1 — Revisão e seleção:** critérios de comparação e catálogo de materiais candidatos.
+- [ ] **Fase 2 — Estudo experimental:** plano de ensaios e caracterização em laboratório apropriado.
+- [ ] **Fase 3 — Protótipo de instrumentação:** aquisição e registro de dados em bancada.
+- [ ] **Fase 4 — Demonstração ambiental:** somente após revisão de segurança, supervisão institucional e autorizações necessárias.
+- [ ] **Fase 5 — Divulgação:** relatório, dados, lições aprendidas e documentação para reprodução.
+
+## Como participar
+
+Consulte [CONTRIBUTING.md](CONTRIBUTING.md). Sugestões iniciais podem ser enviadas como *Issues*. Discussões conceituais, dúvidas e propostas de colaboração são bem-vindas.
+
+## Estrutura
+
+- `docs/` — proposta, método, referências e decisões.
+- `research/` — revisão temática e catálogo de materiais.
+- `data/` — dados e metadados de experimentos.
+- `hardware/` — documentação de componentes e protótipos.
+- `software/` — análise e simulações.
+- `.github/` — modelos de Issues e Pull Requests.
+
+## Licenciamento
+
+O repositório contém uma licença GPL-3.0. Ela é apropriada para software; não se deve presumir que resolva automaticamente o licenciamento de documentação, dados, desenhos de hardware ou contribuições de terceiros. A política por tipo de conteúdo será definida em `docs/licensing-policy.md` antes de publicar novos artefatos técnicos.
+
+## Aviso institucional
+
+Este é, neste momento, um projeto independente em fase de estruturação. Qualquer vínculo com universidade, laboratório, programa de extensão ou instituição dependerá de convite, aprovação e formalização próprios.
