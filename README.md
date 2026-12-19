@@ -5,7 +5,7 @@
 > **Status:** Fase 0 — organização, revisão bibliográfica e definição do primeiro estudo experimental.  
 > **Natureza:** iniciativa independente em estruturação; não representa oficialmente o IFUSP, a USP ou qualquer outra instituição.
 
-# Princípios orientadores
+## Princípios orientadores
 
 O Projeto de Desenvolvimnento Espacial Aberto busca construir uma relação entre ciência, tecnologia, natureza e sociedade, e fundamentos que contemplam a responsabilidade e a cooperação no respeito à vida.
 
