@@ -1,4 +1,4 @@
-# Projeto de Desenvolvimento Espacial Aberto Física
+# Projeto de Desenvolvimento Espacial Aberto IFUSP
 
 **Pesquisa aberta em materiais, instrumentação e sustentabilidade para aplicações na alta atmosfera e no espaço.**
 
