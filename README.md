@@ -52,7 +52,7 @@ Nenhum material será considerado adequado para voo apenas com base em sua orige
 
 ## Linhas de pesquisa
 
-1. **Materiais e sustentabilidade:** olímeros, compósitos, materiais reciclados e alternativas de menor impacto.
+1. **Materiais e sustentabilidade:** polímeros, compósitos, materiais reciclados e alternativas de menor impacto.
 2. **Plataformas experimentais:** arquitetura modular, recuperação e reutilização de cargas de pesquisa.
 3. **Instrumentação:** sensores, aquisição de dados e telemetria.
 4. **Ambiente de alta altitude:** estudo de temperatura, pressão, radiação UV e outras condições ambientais.
