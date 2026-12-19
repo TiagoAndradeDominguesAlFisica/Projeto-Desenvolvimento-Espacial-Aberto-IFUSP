@@ -93,7 +93,6 @@ Consulte [CONTRIBUTING.md](CONTRIBUTING.md). Sugestões iniciais podem ser envia
 - `software/` — análise e simulações.
 - `.github/` — modelos de Issues e Pull Requests.
 - `conceitos/` conceitos.
-- 
 
 ## Licenciamento
 
