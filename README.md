@@ -1,4 +1,4 @@
-# Projeto de Desenvolvimento Espacial Aberto
+# Projeto de Desenvolvimento Espacial Aberto Física
 
 **Pesquisa aberta em materiais, instrumentação e sustentabilidade para aplicações na alta atmosfera e no espaço.**
 
