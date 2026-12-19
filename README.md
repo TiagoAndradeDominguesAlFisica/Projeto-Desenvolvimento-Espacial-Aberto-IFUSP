@@ -29,7 +29,7 @@ são bem vindos para compor e fornecer mais ideias para o desenvolvimento, além
 
 Investigar e desenvolver, de forma colaborativa e documentada, materiais, métodos experimentais e tecnologias acessíveis que contribuam para aplicações espaciais mais sustentáveis.
 
-O projeto busca aproximar Física dos Materiais, Física Experimental, Engenharia, Química, Computação, design e divulgação científica. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
+O projeto busca aproximar Física dos Materiais, Física Experimental, Engenharia, Química, Computação, design e divulgação científica, educação en ensino e demais áreas como os ramos das ciências naturais. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
 
 ## Problema de pesquisa
 
