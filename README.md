@@ -30,6 +30,8 @@ Investigar e desenvolver, de forma colaborativa e documentada, materiais, métod
 
 O projeto busca aproximar Física, Educação e Ensino e demais áreas como os ramos das ciências naturais. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
 
+Assim como também colaboração com Instituto Federais, Universidades Federais e Estaduais, e escolas no geral.
+
 ## Problema de pesquisa
 
 Como materiais e soluções de baixo custo podem ser caracterizados e avaliados para uso em plataformas experimentais destinadas à alta atmosfera, considerando desempenho, reparabilidade, recuperação, ciclo de vida e geração de resíduos?
