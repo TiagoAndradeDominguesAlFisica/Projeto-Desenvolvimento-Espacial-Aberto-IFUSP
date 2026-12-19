@@ -18,7 +18,7 @@ A cooperação entre o todo e a busca de desenvolver uma comunidade que possar c
 
 Buscar desenvolver soluções alternativas, mais acessíveis, em eixo com menos impacto ambiental, menor custo energético, menor geração de poluição, assim como materiais ou meios de locomoção, buscando um desenvolvimento sustentável e responsável um com os outros.
 Além de questões como reaproveitamento, e desenvolvimento de ideias. Também um desenvolvimento no campo educacional, a ideia é cultivar um ambiente de estudos e desenvolvimento conjunto que abarque esses pontos, e conhecimentos como artesanais, ecológicos, e observações naturais,
-são bem vindos para compor e fornecer mais ideias para o desenvolvimento, além de conhecimentos pedagógicos e as diferentes práticas e metodologias, envolvida no ensino.
+são bem vindos para compor e fornecer mais ideias para o desenvolvimento, além de conhecimentos pedagógicos e as diferentes práticas e metodologias, envolvidas no ensino.
 
 
 
