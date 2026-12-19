@@ -24,8 +24,7 @@ são bem vindos para compor e fornecer mais ideias para o desenvolvimento, além
 
 ## Visão
 
-Investigar e desenvolver, de forma colaborativa e documentada, materiais, métodos experimentais e tecnologias acessíveis, que contribuam para aplicações espaciais mais sustentáveis. Assim também como ferramentas, modelos e métodos que possam contribuir no ensino e aprendizagem dos conhecimentos aqui desenvolvidos, e também em seu processamento, seja para uso didático, ou prático.
-
+Investigar e desenvolver, de forma colaborativa e documentada, materiais, métodos experimentais e tecnologias acessíveis, que contribuam para aplicações espaciais mais sustentáveis. Assim também como ferramentas, modelos e métodos que possam contribuir no ensino e aprendizagem dos conhecimentos aqui desenvolvidos, seja para uso didático, ou prático. E também em seu processamento.
 
 O projeto busca aproximar Física dos Materiais, Física Experimental, Engenharia, Química, Computação, design e divulgação científica, educação en ensino e demais áreas como os ramos das ciências naturais. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
 
