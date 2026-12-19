@@ -57,7 +57,7 @@ Nenhum material será considerado adequado para voo apenas com base em sua orige
 5. **Tecnologias espaciais:** revisão teórica de propulsão, métodos alternativos de acesso ao espaço e mitigação de detritos.
 6. **Modelagem e dados:** simulações, análise e publicação de conjuntos de dados.
 7. **Lançadores:** Ideias de lançadores e outras fformas de propulsão alternativas.
-8. **Conceitos** veículos espaciais, métodos de locomoção até a [orbita mesmo que um estudo conceitual com pouco de teoria
+8. **Conceitos** veículos espaciais, métodos de locomoção até a órbita mesmo que um estudo conceitual com pouco de teoria
 9. **Ferramentas e métodos educativos:** métodos e ferramentas educativas que podem auxiliar na compreensão, ensino e divulgação do conteúdo aqui desenvolvido.
  
 ## Princípios
