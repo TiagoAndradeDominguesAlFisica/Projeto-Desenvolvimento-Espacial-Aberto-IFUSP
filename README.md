@@ -7,30 +7,23 @@
 
 ## Princípios orientadores
 
-O Projeto de Desenvolvimento Espacial Aberto IFUSP busca construir uma relação entre ciência, tecnologia, natureza e sociedade, e fundamentos que contemplam a responsabilidade e a cooperação no respeito à vida.
+O Projeto de Desenvolvimento Espacial Aberto IFUSP busca construir uma relação entre ciência, tecnologia, natureza e sociedade, orientada pela responsabilidade, pela cooperação e pelo respeito à vida.
 
- O conhecimento pode se manifestar de diversas formas, com diferentes linguagens,
-práticas, observacionais, contemplativas, construtivas e tecnológicas. As diversas formas de expressão são complementares, e nos permitem visualizar de diferentes perspectivas os fenômenos
-e comportamentos, assim permitindo criar um conhecimento ciêntífíco construtivo e cooperativo.
+O conhecimento pode se manifestar de diversas formas, por meio de diferentes linguagens e práticas: observacionais, contemplativas, construtivas e tecnológicas. Essas formas de expressão são complementares e permitem observar fenômenos e comportamentos por diferentes perspectivas, contribuindo para a construção coletiva do conhecimento científico.
 
-É preciso se atentar também da relação com a natureza, não só como uma fonte de recursos, mas como algo vivo, em que existe relações de aprendizado, comunicação, interação, cooperação e manejo.
-A cooperação entre o todo e a busca de desenvolver uma comunidade que possa construir conhecimento baseados nessa cooperação, na relação e cuidado com o próximo, e na responsabilidade com relação o ambiente.
+A natureza não é considerada apenas uma fonte de recursos, mas também um conjunto vivo de relações, processos e sistemas dos quais podemos aprender. O projeto procura cultivar uma comunidade de estudo e desenvolvimento baseada na cooperação, no cuidado com as pessoas e na responsabilidade ambiental.
 
-Buscar desenvolver soluções alternativas, mais acessíveis, em eixos como: menor impacto ambiental, menor custo energético, menor geração de poluição, assim como materiais ou meios de locomoção, buscando um desenvolvimento sustentável e responsável um com os outros.
-Além de questões como reaproveitamento, e desenvolvimento de ideias. Também um desenvolvimento no campo educacional, a ideia é cultivar um ambiente de estudos e desenvolvimento conjunto que abarque esses pontos, e conhecimentos como artesanais, ecológicos, e observações naturais,
-são bem vindos para compor e fornecer mais ideias para o desenvolvimento, além de conhecimentos pedagógicos e as diferentes práticas e metodologias, envolvidas no ensino.
-
-
+Busca-se desenvolver soluções acessíveis e responsáveis, considerando menor impacto ambiental, consumo de energia, geração de poluição, reaproveitamento, reparabilidade e ciclo de vida dos materiais. Conhecimentos artesanais, ecológicos, observações da natureza, práticas construtivas e conhecimentos pedagógicos são bem-vindos e podem dialogar com a ciência e a tecnologia.
 
 ## Objetivos
 
-Investigar e desenvolver, de forma colaborativa e documentada, materiais, métodos experimentais e tecnologias acessíveis, que contribuam para aplicações espaciais mais sustentáveis. Assim também como ferramentas, modelos e métodos que possam contribuir no ensino e aprendizagem dos conhecimentos aqui desenvolvidos, seja para uso didático, ou prático. E também em seu processamento.
+Investigar e desenvolver, de forma colaborativa e documentada, materiais, métodos experimentais e tecnologias acessíveis que possam contribuir para aplicações espaciais mais sustentáveis. O projeto também busca desenvolver ferramentas, modelos e métodos que apoiem o ensino, a aprendizagem e a divulgação dos conhecimentos envolvidos.
 
-É importante destacar que um dos desafios está justamente em educar com valor prático, ou seja trasmitir o conhecimento e técnica de maneira que ele possa ser utilizado. Por muitas vezes é feito manobras didáticas de simplificação, que podem acabar por cortar certos conteúdos ou conhecimentos essenciais, mas há também o problema de por exemplo, basear o ensino em grandes demonstrações algébricas, e tornar o conteúdo mais complicado para aqueles mais leigos entenderem, e também não transmitir o sentido físico que aquelas operações podem carregar . Um desafio é criar ferramentas e linguagens  que cultivem esse cuidado técnico, mas também permitam um melhor aprendizado e ensino de conceitos chave. Por muitas vezes há esse problema no ensino de física, confundindo o conteúdo da física, por exemplo com apenas grandes formulações matemáticas, e não na modelagem para explicar certo fenômeno, essa modelagem pode utilizar diversas ferramentas e linguagens para descrever a observação.
+Um desafio educacional é transmitir conhecimentos e técnicas de maneira que seu sentido físico e sua aplicação possam ser compreendidos. A Física não se reduz a formulações matemáticas: a modelagem de um fenômeno pode mobilizar linguagem natural, matemática, desenhos, gráficos, experimentos, construção, instrumentação e programação. O projeto pretende explorar essas diferentes linguagens sem perder o rigor científico.
 
-O projeto busca aproximar Física, Educação e Ensino e demais áreas como os ramos das ciências naturais. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
+O projeto busca aproximar Física, Educação, Ensino e outras áreas das ciências naturais. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
 
-Assim como também possível colaboração com Instituto Federais, Universidades Federais e Estaduais, escolas da rede pública, Fabs e Fábricas de cultura, etc...
+Possíveis colaborações com institutos federais, universidades, escolas públicas, Fab Labs, Fábricas de Cultura e outras organizações dependerão de diálogo e formalização próprios.
 
 ## Problema de pesquisa
 
@@ -58,10 +51,10 @@ Nenhum material será considerado adequado para voo apenas com base em sua orige
 4. **Ambiente de alta altitude:** estudo de temperatura, pressão, radiação UV e outras condições ambientais.
 5. **Tecnologias espaciais:** revisão teórica de propulsão, métodos alternativos de acesso ao espaço e mitigação de detritos.
 6. **Modelagem e dados:** simulações, análise e publicação de conjuntos de dados.
-7. **Lançadores:** ideias de lançadores e outras formas de propulsão alternativas (sei que é meio redundante por que isso já se apresenta em Tecnologia espaciais, mas talvez seja um enfoque mais específíco).
-8. **Conceitos** ideias de conceitos, de veículos espaciais, métodos de locomoção até a órbita, espacial, etc. Mesmo que um estudo conceitual com um pouco de teoria.
-9. **Ferramentas e métodos educativos:** métodos e ferramentas educativas que podem auxiliar na compreensão, ensino e divulgação do conteúdo aqui desenvolvido.
- 
+7. **Lançadores:** estudo conceitual e revisão de sistemas de lançamento e propulsão.
+8. **Conceitos de veículos e mobilidade espacial:** estudos teóricos de arquiteturas, veículos e métodos de acesso à órbita.
+9. **Ferramentas e métodos educativos:** ferramentas e métodos que auxiliem na compreensão, no ensino e na divulgação dos conteúdos desenvolvidos.
+
 ## Princípios
 
 - **Método científico:** hipóteses, métodos, incertezas, dados e limitações explícitos.
@@ -92,11 +85,11 @@ Consulte [CONTRIBUTING.md](CONTRIBUTING.md). Sugestões iniciais podem ser envia
 - `hardware/` — documentação de componentes e protótipos.
 - `software/` — análise e simulações.
 - `.github/` — modelos de Issues e Pull Requests.
-- `conceitos/` conceitos.
+- `conceitos/` — estudos conceituais.
 
 ## Licenciamento
 
-O repositório contém uma licença GPL-3.0. Ela é apropriada para software; não se deve presumir que resolva automaticamente o licenciamento de documentação, dados, desenhos de hardware ou contribuições de terceiros. A política por tipo de conteúdo será definida em `docs/licensing-policy.md` antes de publicar novos artefatos técnicos.
+O arquivo `LICENSE` na raiz contém a GNU GPL-3.0, destinada ao código-fonte e aos scripts do projeto. Documentação, desenhos de hardware, arquivos CAD e dados científicos podem exigir licenças diferentes. A política de licenciamento por categoria, incluindo orientações para contribuições e materiais de terceiros, está descrita em [docs/licensing-policy.md](docs/licensing-policy.md). Consulte essa política antes de reutilizar ou publicar materiais do repositório.
 
 ## Aviso institucional
 
