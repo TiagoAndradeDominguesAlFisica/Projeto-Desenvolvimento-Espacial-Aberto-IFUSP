@@ -10,7 +10,7 @@
 O Projeto de Desenvolvimento Espacial Aberto busca construir uma relação entre ciência, tecnologia, natureza e sociedade, e fundamentos que contemplam a responsabilidade e a cooperação no respeito à vida.
 
  O conhecimento pode se manifestar de diversas formas, com diferentes linguagens,
-práticas, observacionais, comtemplativas, construtivas e tecnológicas. As diversas formas de expressão são complementares, e nos permitem visualizar de diferentes perspectivas os fenômenos
+práticas, observacionais, contemplativas, construtivas e tecnológicas. As diversas formas de expressão são complementares, e nos permitem visualizar de diferentes perspectivas os fenômenos
 e comportamentos, assim permitindo criar um conhecimento ciêntifíco construtivo e cooperativo.
 
 É preciso se atentar também da relação com a natureza, não só como uma fonte de recursos, mas como algo vivo, em que existe relações de aprendizado, comunicação, e interação e cooperação.
