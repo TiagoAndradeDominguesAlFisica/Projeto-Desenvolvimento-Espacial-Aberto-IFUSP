@@ -16,7 +16,7 @@ e comportamentos, assim permitindo criar um conhecimento ciêntifíco construtiv
 É preciso se atentar também da relação com a natureza, não só como uma fonte de recursos, mas como algo vivo, em que existe relações de aprendizado, comunicação, interação e cooperação.
 A cooperação entre o todo e a busca de desenvolver uma comunidade que possar construir conhecimento baseados nessa cooperação, na relação e cuidado com o próximo, e na resposabilidade com relação o ambiente.
 
-Buscar desenvolver soluções alternativas, com menos impacto, menos custo energético, menos poluição, assim como materiais ou meios de locomoção, buscando um desenvolvimento sustentável e responsável um com os outros.
+Buscar desenvolver soluções alternativas, mais acessíveis, em eixo com menos impacto ambiental, menor custo energético, menor geração de poluição, assim como materiais ou meios de locomoção, buscando um desenvolvimento sustentável e responsável um com os outros.
 Além de questões como reaproveitamento, e desenvolvimento de ideias. Também um desenvolvimento no campo educacional, a ideia é cultivar um ambiente de estudos e desenvolvimento conjunto que abarque esses pontos, e conhecimentos como artesanais, ecológicos, e observações naturais,
 são bem vindos para compor e fornecer mais ideias para o desenvolvimento, além de conhecimentos pedagógicos e as diferentes práticas e metodologias, envolvida no ensino.
 
