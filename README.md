@@ -28,7 +28,7 @@ Investigar e desenvolver, de forma colaborativa e documentada, materiais, métod
 
 É importante destacar que um dos desafios está justamente em educar com valor prático,ou seja trasmitir o conhecimento e técnica de maneira que ele possa ser utilizado, por muitas vezes é feito manobras didáticas de simplificação, que podem acabar por cortar certos conteúdos ou conhecimentos essenciais, mas há também o problema de por exemplo criar grandes demonstrações algébricas, e tornar o conteúdo mais complicado para aqueles mais leigos no entenderem. Um desafio é criar ferramentas e linguagens  que cultivem esse cuidado técnico, mas também permitam um melhor aprendizado e ensino de conceitos chave. Por muitas vez há esse problema no ensino de física, confundindo o conteúdo da física, por exemplo com apenas grandes formulações matemáticas, e não na modelagem para explicar certo fenômeno, essa modelagem pode utilizar diversas ferramentas e linguagens para descrever a observação.
 
-O projeto busca aproximar Física dos Materiais, Física Experimental, Engenharia, Química, Computação, design e divulgação científica, educação e ensino e demais áreas como os ramos das ciências naturais. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
+O projeto busca aproximar Física, Educação e Ensino e demais áreas como os ramos das ciências naturais. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
 
 
 ## Problema de pesquisa
