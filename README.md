@@ -30,7 +30,7 @@ Investigar e desenvolver, de forma colaborativa e documentada, materiais, métod
 
 O projeto busca aproximar Física, Educação e Ensino e demais áreas como os ramos das ciências naturais. A participação é aberta a estudantes, pesquisadores, educadores, makers e pessoas interessadas.
 
-Assim como também colaboração com Instituto Federais, Universidades Federais e Estaduais, e escolas no geral.
+Assim como também colaboração com Instituto Federais, Universidades Federais e Estaduais, escolas da rede pública, Fabs e fábricas de cultura, etc...
 
 ## Problema de pesquisa
 
