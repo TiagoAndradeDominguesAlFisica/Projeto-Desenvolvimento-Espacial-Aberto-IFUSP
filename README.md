@@ -7,7 +7,7 @@
 
 ## Princípios orientadores
 
-O Projeto de Desenvolvimento Espacial Aberto busca construir uma relação entre ciência, tecnologia, natureza e sociedade, e fundamentos que contemplam a responsabilidade e a cooperação no respeito à vida.
+O Projeto de Desenvolvimento Espacial Aberto IFUSP busca construir uma relação entre ciência, tecnologia, natureza e sociedade, e fundamentos que contemplam a responsabilidade e a cooperação no respeito à vida.
 
  O conhecimento pode se manifestar de diversas formas, com diferentes linguagens,
 práticas, observacionais, contemplativas, construtivas e tecnológicas. As diversas formas de expressão são complementares, e nos permitem visualizar de diferentes perspectivas os fenômenos
