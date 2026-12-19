@@ -62,7 +62,7 @@ Nenhum material será considerado adequado para voo apenas com base em sua orige
 8. **Conceitos** ideias de conceitos, de veículos espaciais, métodos de locomoção até a órbita, espacial, etc. Mesmo que um estudo conceitual com um pouco de teoria.
 9. **Ferramentas e métodos educativos:** métodos e ferramentas educativas que podem auxiliar na compreensão, ensino e divulgação do conteúdo aqui desenvolvido.
  
-## Princípios
+## Princípios II
 
 - **Método científico:** hipóteses, métodos, incertezas, dados e limitações explícitos.
 - **Abertura:** documentação pública e histórico de alterações.
