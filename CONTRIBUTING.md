@@ -29,7 +29,15 @@ Obrigado pelo interesse no Projeto de Desenvolvimento Espacial Aberto. A colabor
 
 ## Segurança e responsabilidade
 
-Não publique instruções para atividades perigosas ou experimentos de alto risco. Ensaios físicos, elétricos, térmicos, de pressão, de voo ou em ambientes especiais exigem avaliação de risco, instalações apropriadas, supervisão qualificada e autorizações pertinentes. A documentação pública deve priorizar objetivos, critérios de avaliação, resultados e segurança.
+A experimentação faz parte do desenvolvimento científico e tecnológico. Reconhecemos que determinadas atividades podem envolver riscos, e entendemos que identificá-los, avaliá-los e estabelecer medidas de prevenção faz parte do próprio processo de pesquisa.
+
+Experimentos e ensaios físicos, elétricos, térmicos, mecânicos, de pressão, de voo ou realizados em ambientes especiais devem considerar suas condições de execução, os possíveis riscos envolvidos e as medidas necessárias para sua realização responsável. Quando aplicável, devem contar com instalações apropriadas, supervisão qualificada e as autorizações pertinentes.
+
+A documentação dos experimentos deve apresentar, sempre que relevante, os riscos identificados, as limitações conhecidas, os procedimentos de segurança e os critérios para interromper uma atividade caso as condições previstas não sejam atendidas.
+
+O objetivo não é desencorajar a experimentação, mas incentivar uma cultura de pesquisa responsável, na qual a investigação, a construção, os testes e o aprendizado aconteçam com consciência dos riscos e respeito à segurança das pessoas e do ambiente.
+
+Atividades que possam causar danos graves ou envolver riscos não controlados não devem ser realizadas ou divulgadas como procedimentos experimentais seguros.
 
 ## Respeito e autoria
 
