@@ -40,3 +40,5 @@ prevista para diferentes categorias de materiais.
 
 Este documento é uma orientação organizacional do projeto, não constitui parecer
 jurídico. A aplicação das licenças deve ser conferida para cada material e contribuição.
+Salvo acordo explícito diferente, estabelecido antes da incorporação do material.
+
