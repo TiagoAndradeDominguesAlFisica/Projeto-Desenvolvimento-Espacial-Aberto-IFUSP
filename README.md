@@ -92,7 +92,7 @@ Consulte [CONTRIBUTING.md](CONTRIBUTING.md). Sugestões iniciais podem ser envia
 - `hardware/` — documentação de componentes e protótipos.
 - `software/` — análise e simulações.
 - `.github/` — modelos de Issues e Pull Requests.
-- `conceitos/` conceitos.
+- `conceitos/` — conceitos.
 
 ## Licenciamento
 
