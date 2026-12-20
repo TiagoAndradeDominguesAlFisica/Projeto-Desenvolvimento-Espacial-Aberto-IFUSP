@@ -8,7 +8,7 @@ seu próprio aviso de licença ou na documentação correspondente.
 
 | Tipo de material | Licença prevista | Identificador SPDX |
 |---|---|---|
-| Software | GNU General Public License, versão 3 | `GPL-3.0-only` |
+| Software | GNU General Public License, versão 3 | `GPL-3.0` |
 | Documentação e textos | Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional | `CC-BY-SA-4.0` |
 | Hardware, esquemas e arquivos CAD | CERN Open Hardware Licence Version 2 - Strongly Reciprocal | `CERN-OHL-S-2.0` |
 | Dados científicos | CC BY 4.0 ou CC0 1.0, conforme indicação de cada conjunto | `CC-BY-4.0` ou `CC0-1.0` |
