@@ -1,41 +1,39 @@
-# Direitos autorais e licenciamento
+# Direitos autorais, autoria e atribuição
 
-Este repositório reúne materiais de naturezas diferentes. Por isso, o licenciamento
-deve ser identificado por arquivo, diretório ou componente, conforme indicado em
-seu próprio aviso de licença ou na documentação correspondente.
+Este documento trata do reconhecimento de autoria e da identificação de materiais protegidos por direitos autorais no Projeto de Desenvolvimento Espacial Aberto IFUSP.
 
-## Licenças previstas na política do projeto
+Para consultar as licenças previstas para cada categoria de material e as condições gerais de reutilização, consulte o [índice de licenciamento](LICENCIAMENTO.md) e a [política de licenciamento](docs/licensing-policy.md).
 
-| Tipo de material | Licença prevista | Identificador SPDX |
-|---|---|---|
-| Software | GNU General Public License, versão 3 | `GPL-3.0` |
-| Documentação e textos | Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional | `CC-BY-SA-4.0` |
-| Hardware, esquemas e arquivos CAD | CERN Open Hardware Licence Version 2 - Strongly Reciprocal | `CERN-OHL-S-2.0` |
-| Dados científicos | CC BY 4.0 ou CC0 1.0, conforme indicação de cada conjunto | `CC-BY-4.0` ou `CC0-1.0` |
+## Autoria e titularidade
 
-## Como determinar a licença de um material
+- A autoria de textos, códigos, desenhos, modelos, dados e demais contribuições deve ser reconhecida de acordo com a participação efetiva e as regras aplicáveis.
+- A publicação de um material no repositório não transfere automaticamente sua autoria ou titularidade ao projeto.
+- Cada pessoa ou entidade mantém os direitos que possui sobre suas contribuições, respeitadas as licenças e autorizações concedidas.
+- A ausência de um aviso de direitos autorais não significa que um material esteja em domínio público ou liberado para qualquer tipo de uso.
 
-1. Verifique o aviso de licença incluído no próprio arquivo, diretório ou conjunto.
-2. Consulte `docs/licensing-policy.md` para conhecer os critérios adotados pelo projeto.
-3. Se não houver indicação clara, não presuma que uma licença específica se aplica
-   automaticamente ao material. Solicite esclarecimento aos responsáveis antes de
-   reutilizá-lo ou redistribuí-lo.
+## Atribuição de materiais
 
-A presença de várias licenças neste repositório não significa que todas se aplicam
-simultaneamente a todos os materiais.
+Quando incluir material próprio ou de terceiros, registre, sempre que possível:
 
-## Materiais de terceiros
+- autoria ou titularidade conhecida;
+- título ou descrição do material;
+- fonte, endereço ou referência de origem;
+- versão ou data, quando disponíveis;
+- licença e condições de uso;
+- modificações realizadas, quando aplicável.
 
-Materiais de terceiros permanecem sujeitos às licenças e condições de seus
-respectivos titulares. A inclusão no repositório não altera essas condições.
-Contribuições devem identificar fontes, autoria e licença, quando aplicável.
+Materiais de terceiros devem manter seus avisos, créditos e condições originais. Sua inclusão no repositório não autoriza a relicenciar, redistribuir ou utilizar esse material além do que a licença ou autorização permitir.
 
-## Relação com o arquivo LICENSE
+## Contribuições
 
-O arquivo `LICENSE` existente na raiz não deve ser substituído por este documento.
-Ele permanece inalterado. Este arquivo apenas explica a organização de licenças
-prevista para diferentes categorias de materiais.
+Ao propor uma contribuição, a pessoa colaboradora deve informar a origem do material e confirmar que possui os direitos ou as autorizações necessárias para compartilhá-lo. A licença aplicável à contribuição deve ser identificada conforme sua categoria e acordada antes da incorporação, de acordo com a [política de licenciamento](docs/licensing-policy.md).
 
-## Observação
+Créditos e reconhecimentos devem ser preservados nas versões posteriores do trabalho, conforme a natureza da contribuição e os termos aplicáveis.
 
-Ao enviar uma contribuição, você confirma que tem direito de compartilhá-la e aceita que ela seja distribuída sob a licença indicada para aquele tipo de conteúdo, a ser explicitada no repositório, salvo acordo explícito diferente estabelecido antes da incorporação.
+## Dúvidas
+
+Quando a autoria, a titularidade, a licença ou a autorização de uso não estiver clara, o material não deve ser tratado como livre para reutilização ou redistribuição. A situação deve ser esclarecida com a pessoa responsável ou com o titular dos direitos antes da publicação ou do uso.
+
+---
+
+Este documento é informativo e não substitui os textos das licenças, contratos, autorizações ou orientações jurídicas aplicáveis.
