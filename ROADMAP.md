@@ -8,7 +8,8 @@ Este roteiro é provisório e será atualizado conforme a revisão bibliográfic
 - [ ] Revisar README, contribuição e código de conduta.
 - [ ] Identificar possíveis orientadores e laboratórios parceiros.
 - [ ] Montar bibliografia inicial com fontes verificáveis.
-- [ ] Definir política de licenças por tipo de arquivo.
+- [x] Definir a política inicial de licenças por tipo de arquivo e documentá-la.
+- [ ] Aplicar e identificar as licenças nos arquivos e diretórios correspondentes, após verificar autoria e permissões.
 
 ## Fase 1 — Pergunta científica e materiais
 - [ ] Formular pergunta de pesquisa delimitada.
