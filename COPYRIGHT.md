@@ -38,7 +38,4 @@ prevista para diferentes categorias de materiais.
 
 ## Observação
 
-Este documento é uma orientação organizacional do projeto, não constitui parecer
-jurídico. A aplicação das licenças deve ser conferida para cada material e contribuição.
-Salvo acordo explícito diferente, estabelecido antes da incorporação do material.
-
+Ao enviar uma contribuição, você confirma que tem direito de compartilhá-la e aceita que ela seja distribuída sob a licença indicada para aquele tipo de conteúdo, a ser explicitada no repositório, salvo acordo explícito diferente estabelecido antes da incorporação.
