@@ -43,4 +43,4 @@ Atividades que possam causar danos graves ou envolver riscos não controlados n�
 
 Seja cordial. Critique ideias e métodos, não pessoas. Reconheça contribuições e fontes. Ao propor conteúdo de terceiros, informe a origem e a licença.
 
-Ao enviar uma contribuição, você confirma que tem direito de compartilhá-la e aceita que ela seja distribuída sob a licença indicada para aquele tipo de conteúdo, a ser explicitada no repositório.
+Ao enviar uma contribuição, você confirma que tem direito de compartilhá-la e aceita que ela seja distribuída sob a licença indicada para aquele tipo de conteúdo, a ser explicitada no repositório, salvo acordo explícito diferente estabelecido antes da incorporação.
