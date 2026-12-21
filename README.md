@@ -5,7 +5,8 @@
 > **Status:** Fase 0 — organização, revisão bibliográfica e definição do primeiro estudo experimental.  
 > **Natureza:** iniciativa independente em estruturação; não representa oficialmente o IFUSP, a USP ou qualquer outra instituição.
 
-## Princípios orientadores
+<details>
+<summary><h2>Princípios orientadores</h2></summary>
 
 O Projeto de Desenvolvimento Espacial Aberto IFUSP busca construir uma relação entre ciência, tecnologia, natureza e sociedade, e fundamentos que contemplam a responsabilidade e a cooperação no respeito à vida.
 
@@ -19,7 +20,7 @@ A cooperação entre o todo e a busca de desenvolver uma comunidade que possa co
 Buscar desenvolver soluções alternativas, mais acessíveis, em eixos como: menor impacto ambiental, menor custo energético, menor geração de poluição, assim como materiais ou meios de locomoção, buscando um desenvolvimento sustentável e responsável um com os outros.
 Além de questões como reaproveitamento, e desenvolvimento de ideias. Também um desenvolvimento no campo educacional, a ideia é cultivar um ambiente de estudos e desenvolvimento conjunto que abarque esses pontos, e conhecimentos como artesanais, ecológicos, e observações naturais,
 são bem vindos para compor e fornecer mais ideias para o desenvolvimento, além de conhecimentos pedagógicos e as diferentes práticas e metodologias, envolvidas no ensino.
-
+</details>
 
 
 ## Objetivos
