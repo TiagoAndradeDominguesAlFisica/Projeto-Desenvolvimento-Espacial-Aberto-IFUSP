@@ -36,6 +36,7 @@ Assim como também possível colaboração com Instituto Federais, Universidades
 <summary><h2> Problema de pesquisa </h2></summary>
 
 Como materiais e soluções de baixo custo podem ser caracterizados e avaliados para uso em plataformas experimentais destinadas à alta atmosfera, considerando desempenho, reparabilidade, recuperação, ciclo de vida e geração de resíduos?
+
 <details>
 
  <details>
