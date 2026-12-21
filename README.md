@@ -70,7 +70,8 @@ Essas fontes têm escopos e métodos distintos. Os dados devem ser identificados
 Consulte [research/materials/README.md](research/materials/README.md) para conhecer melhor essas fontes e as orientações para registrar dados.
 
 </details>
- 
+
+ <details>
 <summary><h2> Linhas de pesquisa </h2></summary>
 
 1. **Materiais e sustentabilidade:** polímeros, compósitos, materiais reciclados e alternativas de menor impacto.
