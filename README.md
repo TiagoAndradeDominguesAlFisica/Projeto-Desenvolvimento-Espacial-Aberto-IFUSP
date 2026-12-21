@@ -1,6 +1,6 @@
 # Projeto de Desenvolvimento Espacial Aberto IFUSP
 
-**Pesquisa aberta em materiais, instrumentação e sustentabilidade para aplicações na alta atmosfera e no espaço.**
+A iniciativa busca desenvolver progressivamente conhecimentos científicos, materiais, instrumentação e tecnologias aeroespaciais, começando por pesquisas experimentais de menor complexidade e avançando conforme a capacidade técnica, infraestrutura, colaboração e autorizações disponíveis.
 
 > **Status:** Fase 0 — organização, revisão bibliográfica e definição do primeiro estudo experimental.  
 > **Natureza:** iniciativa independente em estruturação; não representa oficialmente o IFUSP, a USP ou qualquer outra instituição.
