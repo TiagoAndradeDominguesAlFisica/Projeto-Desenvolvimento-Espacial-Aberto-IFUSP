@@ -49,6 +49,17 @@ O estudo poderá considerar:
 
 Nenhum material será considerado adequado para voo apenas com base em sua origem natural, reciclada ou biodegradável. As propriedades e limitações precisam ser medidas e documentadas.
 
+## Ideia de estudo inicial: grupo de estudos e pesquisa sobre materiais sustentáveis para aplicações aeroespaciais.
+
+O grupo poderia começar com:
+- Levantamento bibliográfico;
+- Identificação de materiais candidatos;
+- Comparação de propriedades físicas;
+- Organização de referências;
+- Desenvolvimento de modelos e materiais educativos.
+As atividades experimentais ficariam condicionadas à infraestrutura, orientação e supervisão adequadas.
+
+
 ## Linhas de pesquisa
 1. **Materiais e sustentabilidade:** polímeros, compósitos, materiais reciclados e alternativas de menor impacto.
 2. **Plataformas experimentais:** arquitetura modular, recuperação e reutilização de cargas de pesquisa.
