@@ -37,10 +37,7 @@ Assim como também possível colaboração com Instituto Federais, Universidades
 
 Como materiais e soluções de baixo custo podem ser caracterizados e avaliados para uso em plataformas experimentais destinadas à alta atmosfera, considerando desempenho, reparabilidade, recuperação, ciclo de vida e geração de resíduos?
 
-</details>
-
- <details>
-<summary><h2> Primeiro recorte: caracterização de materiais </h2></summary>
+## Primeiro recorte: caracterização de materiais 
 
 A primeira etapa será um estudo comparativo, em ambiente de laboratório e sob orientação adequada, de materiais candidatos para componentes não críticos de uma plataforma experimental recuperável.
 
