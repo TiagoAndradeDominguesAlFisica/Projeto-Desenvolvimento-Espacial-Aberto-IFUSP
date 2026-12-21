@@ -69,15 +69,6 @@ Nenhum material será considerado adequado para voo apenas com base em sua orige
 - **Colaboração:** acolher contribuições de diferentes formações e níveis de experiência.
 - **Reprodutibilidade:** registrar condições de ensaio, instrumentos, calibração e versões dos arquivos.
 
-## Etapas de desenvolvimento
-
-- [ ] **Fase 0 — Organização:** escopo, referências, governança e identificação de possíveis orientadores/parceiros.
-- [ ] **Fase 1 — Revisão e seleção:** critérios de comparação e catálogo de materiais candidatos.
-- [ ] **Fase 2 — Estudo experimental:** plano de ensaios e caracterização em laboratório apropriado.
-- [ ] **Fase 3 — Protótipo de instrumentação:** aquisição e registro de dados em bancada.
-- [ ] **Fase 4 — Demonstração ambiental:** somente após revisão de segurança, supervisão institucional e autorizações necessárias.
-- [ ] **Fase 5 — Divulgação:** relatório, dados, lições aprendidas e documentação para reprodução.
-
 ## Como participar
 
 Consulte [CONTRIBUTING.md](CONTRIBUTING.md). Sugestões iniciais podem ser enviadas como *Issues*. Discussões conceituais, dúvidas e propostas de colaboração são bem-vindas.
