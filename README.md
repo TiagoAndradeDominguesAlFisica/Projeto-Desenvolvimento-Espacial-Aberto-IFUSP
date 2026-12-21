@@ -31,7 +31,7 @@ O projeto busca aproximar Física, Educação e Ensino e demais áreas como os r
 
 Assim como também possível colaboração com Instituto Federais, Universidades Federais e Estaduais, escolas da rede pública, Fabs e Fábricas de cultura, etc...
 
-## Problema de pesquisa
+## Problema de pesquisa inicial
 
 Como materiais e soluções de baixo custo podem ser caracterizados e avaliados para uso em plataformas experimentais destinadas à alta atmosfera, considerando desempenho, reparabilidade, recuperação, ciclo de vida e geração de resíduos?
 
