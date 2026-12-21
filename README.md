@@ -50,6 +50,18 @@ O estudo poderá considerar:
 
 Nenhum material será considerado adequado para voo apenas com base em sua origem natural, reciclada ou biodegradável. As propriedades e limitações precisam ser medidas e documentadas.
 
+## Bases de dados e referências para pesquisa de materiais
+
+O projeto reúne referências a bases de dados e repositórios que podem apoiar a revisão bibliográfica, a consulta de propriedades e a caracterização de materiais:
+
+- **[RRUFF](https://rruff.info/):** dados mineralógicos e espectroscópicos, incluindo informações Raman, infravermelho e difração de raios X.
+- **[Materials Project](https://materialsproject.org/):** estruturas e propriedades de materiais obtidas principalmente por métodos computacionais.
+- **[LPF — Madeiras Brasileiras](https://lpf.florestal.gov.br/pt-br/component/madeirasbrasileiras/):** informações sobre espécies de madeira e propriedades físicas e mecânicas.
+
+Essas fontes têm escopos e métodos distintos. Os dados devem ser identificados conforme sua origem — experimental, computacional ou bibliográfica — e suas condições de uso e atribuição devem ser verificadas antes de qualquer reutilização.
+
+Consulte [research/materials/README.md](research/materials/README.md) para conhecer melhor essas fontes e as orientações para registrar dados.
+
 ## Linhas de pesquisa
 
 1. **Materiais e sustentabilidade:** polímeros, compósitos, materiais reciclados e alternativas de menor impacto.
