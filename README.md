@@ -62,7 +62,6 @@ Essas fontes têm escopos e métodos distintos. Os dados devem ser identificados
 Consulte [research/materials/README.md](research/materials/README.md) para conhecer melhor essas fontes e as orientações para registrar dados.
 
 ## Linhas de pesquisa
-
 1. **Materiais e sustentabilidade:** polímeros, compósitos, materiais reciclados e alternativas de menor impacto.
 2. **Plataformas experimentais:** arquitetura modular, recuperação e reutilização de cargas de pesquisa.
 3. **Instrumentação:** sensores, aquisição de dados e telemetria.
